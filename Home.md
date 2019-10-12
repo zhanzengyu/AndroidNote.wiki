@@ -1,1 +1,1 @@
-Welcome to the AndroidNote wiki!
+记录一些实用小技巧。
