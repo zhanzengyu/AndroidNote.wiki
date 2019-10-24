@@ -12,7 +12,7 @@
 
 [匹配规则](https://github.com/nesger/AndroidNote/wiki/%E5%8C%B9%E9%85%8D%E8%A7%84%E5%88%99)
 
-[博客收集](https://github.com/nesger/AndroidNote/wiki/%E5%8D%9A%E5%AE%A2%E6%94%B6%E9%9B%86)
+[链接收集](https://github.com/nesger/AndroidNote/wiki/%E5%8D%9A%E5%AE%A2%E6%94%B6%E9%9B%86)
 
 [实用工具类](https://github.com/nesger/AndroidNote/wiki/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7%E7%B1%BB)
 
