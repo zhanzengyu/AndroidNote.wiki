@@ -20,3 +20,4 @@
 
 [测试服务器网站](https://github.com/nesger/AndroidNote/wiki/%E6%B5%8B%E8%AF%95%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%BD%91%E7%AB%99)
 
+[插件化方案](https://github.com/nesger/AndroidNote/wiki/%E6%8F%92%E4%BB%B6%E5%8C%96%E6%96%B9%E6%A1%88)
